@@ -13,6 +13,7 @@ training/data/
 *.onnx
 *.pt
 *.engine
+CLAUDE.md
 
 # editor / OS
 .vscode/
