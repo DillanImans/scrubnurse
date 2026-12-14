@@ -1,0 +1,20 @@
+# colcon (in case anyone builds inside the repo)
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ML artifacts: large files stay out of Git
+training/data/
+*.onnx
+*.pt
+*.engine
+
+# editor / OS
+.vscode/
+.idea/
+*.swp
