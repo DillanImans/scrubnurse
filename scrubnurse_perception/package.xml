@@ -3,7 +3,7 @@
 <package format="3">
   <name>scrubnurse_perception</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Camera topics to instrument poses in the robot base frame</description>
   <maintainer email="onigoaki@gmail.com">onigoubuntu24</maintainer>
   <license>MIT</license>
 
